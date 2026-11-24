@@ -4,6 +4,7 @@
   <img alt="mcp" src="https://img.shields.io/badge/MCP-stdio-blue">
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.feely0208/mcp-dsh-plugins"><img alt="registry" src="https://img.shields.io/badge/registry-active-2dd4bf"></a>
   <img alt="plugins" src="https://img.shields.io/badge/plugins-51-005A8C">
+  <a href="https://glama.ai/mcp/servers/feely0208/mcp-dsh-plugins"><img alt="Glama MCP server score" src="https://glama.ai/mcp/servers/feely0208/mcp-dsh-plugins/badges/score.svg"></a>
 </p>
 
 # @deepwhale-cn/mcp-dsh-plugins
